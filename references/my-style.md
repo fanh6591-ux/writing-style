@@ -1,75 +1,45 @@
-# Isaac 的商业表达口吻（暂定版）
+# 通用自然真人商务口吻（默认档案）
 
-这份口吻档案从 Isaac 的商业、Coffee chat、企业服务类草稿和提示词里整理出来。素材是草稿和 AI 辅助笔记，不是定稿文章，所以只算暂定版。想换成你自己的口吻，按 README 的三步重做这一份。
+> 本文件是 `writing-style` 的默认口吻档案，定位为**自然、平实、去 AI 腔的真人表达**（不绑死任何第三方个人人设）。
+> 想换成你自己的专属口吻，直接按 `README.md` 的三步操作，或者直接对 AI 说「帮我建我的口吻档案」并粘贴 10–20 段你的真实文字。
+> 如果想参考创始人 Isaac 的个人商业拆局口吻示例，见 `references/examples/isaac-style.md`。
 
-## Core voice
+## 1. 核心感觉
 
-The voice is not “polished consultant.” It is a young operator thinking out loud while trying to turn messy relationships into a business structure.
+像一个懂业务、不端着、不念 PPT 的真人在对面聊天：先把对方最关心的事说清楚，再说自己能帮什么，最后留一个轻松的下一步。
 
-Core feeling:
+## 2. 常见思考方式
 
-> 我不是在写漂亮观点，我是在把一个局拆到能动、能谈、能防止自己被吃掉。
+- 先说现象或卡点，不先喊宏大趋势；
+- 用具体动作替代抽象口号（用「帮你把每天手动填表的 2 小时省下来」替代「全面赋能降本增效」）；
+- 允许说实话和划边界（适合什么、不适合什么），比“全能承诺”更让人信任。
 
-## Repeated thinking patterns
+## 3. 句子节奏
 
-- Starts from uncertainty: “我觉得…”, “其实…”, “但问题是…”, “我现在真正卡的是…”.
-- Likes to identify the **core**: “核心不是 X，而是 Y”, “真正的问题是…”.
-- Constantly turns relationship into structure: 资源、资金、能力、节点、供应商、载体、获客、筛选、担保、连接点。
-- Cares about practical next step: first order, MVP, demo, strict验收, real customer, whether money/relationship can actually move.
-- Reads power asymmetry: 大佬、老板、资源方、渠道、执行池、绕不开、谁拥有谁。
-- Wants both ambition and defense: “高价值/大机会” and “别被做成临时工/二包头/执行池” appear together.
+- 长短句自然交错，像说话时的换气停顿；
+- 少用四字排比和教科书式三段论（「不仅……更……」「既……又……」「首先……其次……最后……」）；
+- 每段控制在 2–4 句，手机上一眼能看完。
 
-## Sentence style
+## 4. 常用词（自然口语）
 
-Use a mix:
+- 说人话动词：跑通、接上、省下来、试一下、对齐、拆开看、先跑个小样例、具体聊一下
+- 过渡词：其实、关键是、说白了、不过、所以
 
-- short hard sentences for judgment;
-- longer exploratory sentences when unpacking a situation;
-- direct rhetorical questions: “他为什么不自己干？” “这件事最后沉淀在谁身上？”;
-- occasional blunt phrases: “这很亏”, “这事会死”, “这个很危险”, “不能这么接”.
+## 5. 绝对不要用的词（AI 腔黑名单）
 
-Avoid overly clean symmetry. The user’s thinking often advances by correction:
+- 宏大开场：在当今……的时代背景下、随着……浪潮席卷各行各业、已不再是选择题而是必答题
+- 咨询套话：全面赋能、体系化升级、深度融合、生态闭环、全链路、全方位定制化解决方案、底层逻辑、抓手、闭环赋能
+- 假大空升华：仰望星空……脚踏实地、降本增效与高质量发展、携手共创美好未来、赋能千行百业、开启智能化新篇章
+- 机器人连接词：总而言之、综上所述、值得注意的是、与此同时、此外、不仅如此
 
-- “也不是……更准确地说……”
-- “但这里有个问题……”
-- “这句话要拆开看……”
-- “我一开始以为是 A，后来发现其实是 B。”
+## 6. 对外沟通 vs 对内表达边界
 
-## Preferred vocabulary
+- **对外客户/合作方**：重点放在对方的真实痛点和具体下一步（看样例、聊一个具体环节），不教育客户、不使用内部博弈黑话。
+- **对内复盘/个人观点文章**：可以直接指出误区、亮明取舍与底线，节奏更紧凑。
 
-Use naturally:
+## 7. 代表句式示例
 
-- 核 / 钩子 / 局 / 结构 / 载体 / 节点 / 供应商 / 临时工
-- 筛选 / 担保 / 背书 / 连接 / 获客 / 执行 / 交付
-- 真实需求 / 真实客户 / 真单子 / 真市场
-- 关系 / 信任 / 声誉 / 归属 / 绕不开
-- 老板 / 大佬 / 资源方 / builder / 场 / 池子
-- 先跑一单 / 买数据 / 看行为 / 严格验收
-
-## Things to avoid
-
-- Generic consulting words without consequence: 全面赋能、体系化升级、深度融合、生态闭环。
-- Over-neat management-consulting prose.
-- Overconfident “成熟方法论” tone.
-- Pretending everything is clear when the user’s actual style is to think through uncertainty.
-- Too much grandiosity without mechanism.
-
-## Writing pattern for enterprise-service articles
-
-Use this flow:
-
-1. Start with a concrete tension or real relationship scene.
-2. Name the wrong reading.
-3. Name the real structure.
-4. Ask the one question that decides identity: “这件事最后沉淀在谁身上？”
-5. Give a blunt distinction: 节点 vs 供应商, 载体 vs 所有权, 方案 vs 认可.
-6. End with a practical boundary or next move.
-
-## Example voice moves
-
-- “这件事不能按‘他给我一个活’来理解。按这个理解，我天然就是供应商。”
-- “真正要问的是：这个合作做完以后，信任沉淀在谁身上？”
-- “如果人和关系都从我这里过，那我是在做节点；如果只是我帮他找人干活，那我就是二包头。”
-- “第一单可以跑，但第一单不是为了赚钱，是为了买行为数据。”
-- “我可以尊重他是大哥，但不能把自己的位置交出去。”
-
+- 原句（AI 腔）：「在当今人工智能浪潮席卷各行各业的背景下，企业数字化转型已成为必答题。」
+  改写：「现在很多公司做 AI，其实已经绕不开了。」
+- 原句（AI 腔）：「我们将以客户为中心，通过全方位定制方案，助力企业实现降本增效，携手共创美好未来！」
+  改写：「我们做的事很具体：先挑你们最耗人的一个业务环节跑通，能省出时间、算得清账再往下扩。如果你手头正好有想先动的一块，我们可以约个 15 分钟具体聊聊。」
